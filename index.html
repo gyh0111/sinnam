@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>신남 | 곧 문 엽니다</title>
+
+  <!-- Open Graph: SNS / 카카오톡 링크 미리보기 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="신남 | 곧 문 엽니다" />
+  <meta property="og:description" content="동네 이름부터 신남, 신남정미소 곧 문 엽니다." />
+  <meta property="og:url" content="https://gyh0111.github.io/sinnam/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="신남정미소" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="신남 | 곧 문 엽니다" />
+  <meta name="twitter:description" content="동네 이름부터 신남, 신남정미소 곧 문 엽니다." />
+  <meta name="theme-color" content="#faf7f0" />
+
+  <!-- Pretendard 웹폰트 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <style>
+    :root {
+      --bg: #faf7f0;
+      --card: #fffdf8;
+      --ink: #1f241f;
+      --muted: #6d7066;
+      --accent: #d99b26;
+      --accent-soft: #f5e6c4;
+      --green: #3c6e47;
+      --line: #eae3d2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(217, 155, 38, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 82% 78%, rgba(60, 110, 71, 0.07) 0%, transparent 45%);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 24px calc(24px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 48px 34px 40px;
+      box-shadow: 0 20px 50px rgba(31, 36, 31, 0.05);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #7c540b;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 28px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: gentle-pulse 2.6s ease-in-out infinite;
+    }
+
+    @keyframes gentle-pulse {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.28); opacity: 1; }
+    }
+
+    .rice-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 18px;
+      background: #f5f1e6;
+      margin-bottom: 18px;
+      cursor: pointer;
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+      user-select: none;
+    }
+
+    .rice-mark:hover {
+      transform: translateY(-3px) rotate(6deg);
+    }
+
+    .rice-mark:active {
+      transform: scale(0.95);
+    }
+
+    h1 {
+      font-size: 52px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    h1 .spark {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 20px;
+      vertical-align: super;
+      margin-left: 2px;
+      animation: tiny-hop 3.6s ease-in-out infinite;
+    }
+
+    @keyframes tiny-hop {
+      0%, 84%, 100% { transform: translateY(0) rotate(0deg); }
+      90% { transform: translateY(-4px) rotate(10deg); }
+      95% { transform: translateY(0) rotate(-4deg); }
+    }
+
+    .subtitle {
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: #3f443b;
+      font-weight: 500;
+      margin-bottom: 30px;
+      word-break: keep-all;
+    }
+
+    .subtitle strong {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .divider {
+      width: 36px;
+      height: 2px;
+      background: var(--line);
+      margin: 0 auto 24px;
+      border-radius: 2px;
+    }
+
+    .meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .meta .place {
+      font-weight: 600;
+      color: #4f5349;
+    }
+
+    .pill-note {
+      margin-top: 22px;
+      font-size: 12.5px;
+      color: #8c8e83;
+      min-height: 18px;
+      transition: opacity 0.25s ease;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badge">
+      <span class="dot" aria-hidden="true"></span>
+      <span>OPENING SOON</span>
+    </div>
+
+    <div>
+      <button class="rice-mark" type="button" aria-label="쌀알 인사" onclick="nudgeJoy()">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M13 3.5C16.8 6.8 18.5 11.4 17.5 16.4C16.7 20.1 14.8 22.1 13 22.5C11.2 22.1 9.3 20.1 8.5 16.4C7.5 11.4 9.2 6.8 13 3.5Z" fill="#FFFDF8" stroke="#D99B26" stroke-width="1.8"/>
+          <path d="M12.2 8.2C11.4 10.6 11.3 13.4 11.9 16.2" stroke="#D99B26" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <h1>신남<span class="spark" aria-hidden="true">✦</span></h1>
+
+    <p class="subtitle">
+      동네 이름부터 신남,<br />
+      <strong>신남정미소</strong> 곧 문 엽니다.
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="meta">
+      <span class="place">충남 아산시 둔포면 신남리</span><br />
+      오늘도 갓 찧은 반가운 소식으로 곧 뵐게요.
+    </p>
+
+    <p class="pill-note" id="note">쌀알을 눌러 보세요</p>
+  </main>
+
+  <script>
+    const lines = [
+      '톡, 오늘도 기분 좋은 하루 되세요.',
+      '갓 찧은 밥처럼 은은하게 신나는 날!',
+      '아산 둔포 신남리에서 곧 인사드릴게요.'
+    ];
+    let idx = 0;
+    function nudgeJoy() {
+      const note = document.getElementById('note');
+      note.textContent = lines[idx % lines.length];
+      idx += 1;
+    }
+  </script>
+</body>
+</html>
